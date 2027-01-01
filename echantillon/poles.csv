@@ -1,0 +1,5 @@
+id_pole,id_ss_pole,nom_pole,nom_ss_pole,type_pole,type_ss_pole,lon,lat
+P-CV-01,SP-CV-RUE,Centre-ville Exemple,Rue Haute,Centre-ville,rue,2.350000,48.850000
+P-PE-01,SP-PE-GAL,Pôle Exemple Nord,Galerie Nord,Périphérie,galerie,2.360000,48.860000
+P-PE-01,SP-PE-RP,Pôle Exemple Nord,Retail Park Nord,Périphérie,retail-park,2.362000,48.861000
+P-PE-02,SP-PE-PAC,Pôle Exemple Sud,PAC Sud,Périphérie,pac,2.340000,48.840000

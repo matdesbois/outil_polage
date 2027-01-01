@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+*.sqlite
+*.sqlite-journal
+.cache/
+config/connexion.local.json
+config/*.local.json
+.idea/
+.vscode/

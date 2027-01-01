@@ -1,0 +1,14 @@
+[general]
+name=Outil de pôlage
+qgisMinimumVersion=3.16
+qgisMaximumVersion=3.99
+description=Rattache chaque magasin source à un couple id_pole + id_ss_pole et écrit uniquement la table de résultats.
+about=Extension Qt pour QGIS 3 LTR. Import Excel, requête PostGIS ou table PostgreSQL, géocodage BAN et OSM, rapprochement Codata puis pôles, relecture, écriture de la table de résultats.
+version=0.1.0
+author=Outil polage
+email=
+category=Vector
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+tags=polage,geocodage,codata,postgis

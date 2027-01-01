@@ -1,0 +1,6 @@
+id,nom_magasin,adresse,enseigne
+SRC-001,Alpha Galerie,Galerie Nord Exemple,Enseigne Alpha
+SRC-002,Beta Centre,12 rue Haute Exemple,Enseigne Beta
+SRC-003,Gamma Park,Retail Park Nord Exemple,Enseigne Gamma
+SRC-004,Alpha Rue,8 rue Haute Exemple,Enseigne Alpha
+SRC-005,Magasin sans enseigne,1 rue Inconnue,,
