@@ -1,0 +1,13 @@
+{
+  "commentaire": "Seuils provisoires, à ajuster sur les premiers lots réels. Distances en mètres.",
+  "distance_codata_m": 150,
+  "distance_pole_m": 400,
+  "distance_codata_conflit_m": 80,
+  "similarite_nom_min": 0.55,
+  "score_certain": 80,
+  "score_probable": 60,
+  "score_a_revoir": 40,
+  "nominatim_pause_s": 1.1,
+  "ban_pause_s": 0.05,
+  "ban_score_min": 0.4
+}

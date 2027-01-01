@@ -1,0 +1,46 @@
+{
+  "commentaire": "Copier vers un fichier local hors dépôt, ou renseigner ces champs dans l'interface. Aucun secret ici.",
+  "connexion": {
+    "hote": "",
+    "port": 5432,
+    "base": "",
+    "utilisateur": "",
+    "mot_de_passe": "",
+    "schema": ""
+  },
+  "tables": {
+    "enseigne": "",
+    "codata": "",
+    "poles": "",
+    "resultats": ""
+  },
+  "colonnes_enseigne": {
+    "id_enseigne": "id_enseigne",
+    "nom_enseigne": "nom_enseigne"
+  },
+  "colonnes_codata": {
+    "id_codata": "id_codata",
+    "id_enseigne": "id_enseigne",
+    "nom_magasin": "nom_magasin",
+    "adresse": "adresse",
+    "id_pole": "id_pole",
+    "id_ss_pole": "id_ss_pole",
+    "geom": "geom"
+  },
+  "colonnes_poles": {
+    "id_pole": "id_pole",
+    "id_ss_pole": "id_ss_pole",
+    "nom_pole": "nom_pole",
+    "nom_ss_pole": "nom_ss_pole",
+    "type_pole": "type_pole",
+    "type_ss_pole": "type_ss_pole",
+    "geom": "geom"
+  },
+  "geocodage": {
+    "utiliser_ban": true,
+    "utiliser_osm": true,
+    "url_ban": "https://api-adresse.data.gouv.fr/search/",
+    "url_nominatim": "https://nominatim.openstreetmap.org/search",
+    "user_agent": "OutilPolageQGIS/0.1 (usage interne; contact a renseigner)"
+  }
+}

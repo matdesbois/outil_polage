@@ -1,0 +1,4 @@
+id_codata,id_enseigne,nom_magasin,adresse,id_pole,id_ss_pole,lon,lat
+COD-001,ENS-ALPHA,Alpha Galerie,Galerie Nord,P-PE-01,SP-PE-GAL,2.360100,48.860050
+COD-002,ENS-BETA,Beta Centre,12 rue Haute,P-CV-01,SP-CV-RUE,2.350050,48.850020
+COD-003,ENS-GAMMA,Gamma Park,Retail Park Nord,P-PE-01,SP-PE-RP,2.362050,48.861020
